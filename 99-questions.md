@@ -11,9 +11,6 @@ Also: the sample data in the code has a status "ctl updated", but the screens sh
 **Q2. When does billing start?**
 Can an HWB be billed as soon as it is created, or only after delivery? The code keeps a billing stage separate from the movement status, which suggests billing need not wait.
 
-**Q3. How do a booking, a transaction (TN) and an HWB relate?**
-Our guess: one booking has many TNs, one per destination, and each TN gets one HWB.
-
 **Q4. What happens after a failed delivery, and is "Received at Destination" always required?**
 The finished shipment we looked at did not appear to have that status.
 Our guess: it goes back into a new delivery list. How many attempts are allowed, and when is cargo returned to the shipper?
@@ -43,7 +40,7 @@ Prepaid, Collect, On Account Shipper, On Account Consignee. Do they affect billi
 The Cx account cannot open Visibility or Track and Trace.
 
 **Q18. Can one HWB be split over several cargo transfers?**
-The screens show "Remaining Qty" and "Out Qty", which suggests yes.
+The screens show "Remaining Qty" and "Out Qty", and the API stores an `out_qty` for each HWB on each transfer. That suggests yes.
 
 ## Module details
 
@@ -76,6 +73,14 @@ The permissions are separate, but we have not seen the finance roles.
 **Q33. Can two HWBs still share a number?**
 There is an audit page for duplicates. Should new code always use the record ID instead of the HWB number?
 
+## Data and architecture
+
+**Q35. Do the database tables match the API names?**
+Is `booking_meta` really one row per destination, and can one row have more than one HWB?
+
+**Q36. What is the backend stack?**
+It looks like Laravel with Sanctum. Which version, which main packages, and how is the frontend source organised?
+
 ## Access I need
 
 **Q11.** Can I get read access to the frontend and backend repositories?
@@ -90,6 +95,9 @@ Found while reading. None has been tested.
 
 **Q29. Is the staff list inside the public frontend file real?**
 The main frontend file contains a fixed list of 45 people with names, positions, stations and contact numbers. Anyone can download that file without logging in. If they are real people, this is a privacy problem and should be removed first. `[CODE: index-DsG6Y6mb.js]`
+
+**Q34. Does the API return more personal data than screens need?**
+The Receiving list returns the client's compliance record, which has bank account fields. Several lists return the full record of the staff member who created an item, including a date of birth field. We saw the field names only, so they may be empty. We did not see these fields on the Receiving screen. `[API]`
 
 **Q14. Can the login redirect send users to another website?**
 For a signed-in user, the home page follows a full web address given in `?redirect=`. We saw no list of allowed sites in that code. `[CODE: index-DsG6Y6mb.js]`

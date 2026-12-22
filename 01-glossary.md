@@ -18,7 +18,7 @@ Source tags are explained in the [README](README.md#how-to-read-the-sources). En
 ## The numbers and documents
 
 - **Booking number:** identifies one booking. `[SCREEN: Booking]`
-- **TN / TRN / Tracking No.:** the transaction number. A booking can hold several transactions, one per destination: **GUESS (Q3)**. `[CODE: index-DsG6Y6mb.js]` `[TUTORIAL: Create Pickup]`
+- **TN / TRN / Tracking No.:** the transaction number. A booking can hold several transactions, one per destination: **GUESS (Q35)**. `[CODE: index-DsG6Y6mb.js]` `[TUTORIAL: Create Pickup]`
 - **HWB (House Waybill):** the shipment document created when a shipment is confirmed. `[TUTORIAL: Shipping]`
 - **Manifest:** a list of the cargo on one trip. `[GENERAL]` Cerro has pickup, transfer and delivery manifests. `[TUTORIAL: Create Pickup, Cargo Transfer, Delivery]`
 - **CTL (Cargo Transfer List):** the manifest for cargo moved between hubs or branches. `[TUTORIAL: Cargo Transfer]`
