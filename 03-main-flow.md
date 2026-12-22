@@ -49,6 +49,8 @@ GUESS here means we know the status and its place in the order, but have not con
 
 "Who" comes from `[PERM]`. "Confirmed" means the frontend says so; the server side is unseen.
 
+**Billing is a separate track.** An HWB has a movement status (this table) and a billing stage at the same time. See [Shipping](04-modules/02-shipping.md#statuses-one-hwb-two-tracks).
+
 ## Step by step
 
 ### 1. Booking
@@ -109,7 +111,7 @@ In the Billing Engine, charges are added and submitted. Where the HWB goes next 
 
 *Example: the wrong carrier was chosen on HWB-0001. "Update waybill" lets you create the shipment again; "Cancel waybill" would end the whole transaction.*
 
-For each role's full steps, see the guides: [Cx](roles/cx.md), [Fleet](roles/fleet.md), [Operations](roles/operations.md).
+For each role's full steps, see the guides: [Cx](roles/cx.md), [Fleet](roles/fleet.md), [Operations](roles/operations.md). For fields and rules, see the module files listed in the [README](README.md#reading-order).
 
 ## Check yourself
 

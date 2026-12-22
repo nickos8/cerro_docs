@@ -1,6 +1,6 @@
 # 99. Questions for my senior
 
-Most important first. Each GUESS in these docs points to a number here.
+Most important first. Each GUESS in these docs points to a number here. Missing numbers were answered and removed.
 
 ## Main flow
 
@@ -9,7 +9,7 @@ Our guess is the "Status after" column in [03-main-flow.md](03-main-flow.md#stat
 Also: the sample data in the code has a status "ctl updated", but the screens show "CTL In-Progress". Are they the same?
 
 **Q2. When does billing start?**
-Can an HWB be billed as soon as it is created, or only after delivery?
+Can an HWB be billed as soon as it is created, or only after delivery? The code keeps a billing stage separate from the movement status, which suggests billing need not wait.
 
 **Q3. How do a booking, a transaction (TN) and an HWB relate?**
 Our guess: one booking has many TNs, one per destination, and each TN gets one HWB.
@@ -45,6 +45,23 @@ The Cx account cannot open Visibility or Track and Trace.
 **Q18. Can one HWB be split over several cargo transfers?**
 The screens show "Remaining Qty" and "Out Qty", which suggests yes.
 
+## Module details
+
+**Q20. What changes a booking's status?**
+Open, Rescheduled, Ongoing, Cancelled, Closed, Pending. What is the difference between Open and Pending, and when does a booking close?
+
+**Q21. What happens after a second failed pickup?**
+We found no third attempt in the code.
+
+**Q23. Can staff record a pickup or arrival that happened yesterday?**
+The date pickers are set to block past days.
+
+**Q26. Can time markers be saved before departure?**
+The form requires actual times as well as estimates.
+
+**Q27. How is a target delivery date rejected?**
+A Rejected status exists, but the review window only offered Save and Approve.
+
 ## Access I need
 
 **Q11.** Can I get read access to the frontend and backend repositories?
@@ -65,6 +82,9 @@ The page loads `live-preview.min.js` from `tweakcn.com`, an outside site, with n
 
 **Q19. Why are some uploaded documents missing?**
 Some client and shipment attachments returned "404 not found" when their pages opened. `[SCREEN: Client details, Track and Trace]`
+
+**Q28. The approval window shows a made-up name and tracking number**
+Its heading always says the request came from the same sample person, for "TRK2026004", whatever shipment is open. The text is fixed in the code. An approver could be misled. `[CODE: index-BJHMnDoe.js]` `[SCREEN: Visibility]`
 
 **Q16. Typos on screen**
 "House Waybil List" `[SCREEN: Shipping]`, "CONSGINEE" `[SCREEN: Cargo Delivery List]` and "Doccumentation & Administrative Charges" `[CODE: index-Di_jnMEb.js]`.

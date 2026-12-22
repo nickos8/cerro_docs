@@ -22,7 +22,7 @@ Operations dashboard, Shipping, Reports, Vendors, Carriers. `[SCREEN: Operations
 3. Enter the declared value, actual weight, size and number of packages. Chargeable weight is calculated for you.
 4. Review the charges, then confirm.
 
-`[TUTORIAL: Shipping]` `[CODE: index-Di_jnMEb.js]` We saw the client list, but did not open this form on screen.
+`[TUTORIAL: Shipping]` `[CODE: index-Di_jnMEb.js]` We opened the first step of the form for a new shipment, not for a booked one. `[SCREEN: Create Shipment]`
 
 **After:** an HWB is created, with the status Ready for shipment. **GUESS (Q1)**
 
@@ -82,7 +82,7 @@ Operations also moves the status forward, one shipment at a time or with Bulk Up
 
 **Where:** Visibility → For Approval → Actions → Review Target Delivery Date `[SCREEN: Visibility]`
 
-Approve or reject, with manager remarks. `[CODE: index-BJHMnDoe.js]`
+Check the details, add manager remarks, then choose Save and Approve. We saw no Reject button. **GUESS (Q27)** `[SCREEN: Visibility]`
 
 Whether the person who asked for the change can approve it themselves is unknown. **GUESS (Q8)**
 

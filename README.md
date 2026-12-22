@@ -27,9 +27,10 @@ Sources: `[PERM]` for the first three, `[MENU]` for Finance. Details are in [02-
 - [ ] [03-main-flow.md](03-main-flow.md): one shipment from start to finish
 - [ ] [02-roles.md](02-roles.md): who can do what, side by side
 - [ ] Role guides, step by step: [Cx](roles/cx.md), [Fleet](roles/fleet.md), [Operations](roles/operations.md)
+- [ ] Modules, one at a time: [Booking](04-modules/01-booking.md), [Shipping](04-modules/02-shipping.md), [Pickup](04-modules/03-pickup.md), [Receiving](04-modules/04-receiving.md), [Transfer](04-modules/05-transfer.md), [Delivery](04-modules/06-delivery.md), [Visibility](04-modules/07-visibility.md)
 - [ ] [99-questions.md](99-questions.md): what we still need to ask
 
-Planned for later phases, not written yet: one file per module, data model, architecture, a "find a feature" index, and the mobile map.
+Planned for later phases, not written yet: the remaining modules (Data Management, Finance, Dashboards, Admin), data model, architecture, a "find a feature" index, and the mobile map.
 
 ## How to read the sources
 
