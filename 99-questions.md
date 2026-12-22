@@ -24,7 +24,7 @@ Our guess: it goes back into a new delivery list. How many attempts are allowed,
 Both are `operations_l2_supervisor` with the same 76 permissions, so a Custodian can cancel waybills and approve delivery dates.
 
 **Q6. What does each role do in real life?**
-- What do `l2` and `l3` mean in the role names?
+- Roles have levels 1 to 3. What does each level mean?
 - Cx can open the Failed Pickup Updates page by direct link, but it is not in the menu. Should Cx reschedule failed pickups?
 
 **Q7. What controls who can create a shipment?**
@@ -62,6 +62,20 @@ The form requires actual times as well as estimates.
 **Q27. How is a target delivery date rejected?**
 A Rejected status exists, but the review window only offered Save and Approve.
 
+## Finance and admin
+
+**Q30. Is the finance flow in modules 9 and 10 right?**
+We read it from the frontend code and never saw the screens.
+
+**Q31. When is an Accounts Receivable entry created?**
+Is it made for each billed SOA, and does someone create it by hand?
+
+**Q32. Can one person create, approve and pay the same payable?**
+The permissions are separate, but we have not seen the finance roles.
+
+**Q33. Can two HWBs still share a number?**
+There is an audit page for duplicates. Should new code always use the record ID instead of the HWB number?
+
 ## Access I need
 
 **Q11.** Can I get read access to the frontend and backend repositories?
@@ -73,6 +87,9 @@ A Rejected status exists, but the review window only offered Save and Approve.
 ## Possible issues to report
 
 Found while reading. None has been tested.
+
+**Q29. Is the staff list inside the public frontend file real?**
+The main frontend file contains a fixed list of 45 people with names, positions, stations and contact numbers. Anyone can download that file without logging in. If they are real people, this is a privacy problem and should be removed first. `[CODE: index-DsG6Y6mb.js]`
 
 **Q14. Can the login redirect send users to another website?**
 For a signed-in user, the home page follows a full web address given in `?redirect=`. We saw no list of allowed sites in that code. `[CODE: index-DsG6Y6mb.js]`

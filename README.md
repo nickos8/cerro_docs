@@ -17,7 +17,7 @@ Each company signs in through its own page, `/tenant/<company>`. Such a company 
 | Customer Experience (Cx) | Create, reschedule and cancel bookings |
 | Fleet | Pickup, warehouse receiving, delivery |
 | Operations | Everything Fleet does, plus shipments, waybills and approvals |
-| Finance | Billing, invoicing, collections, payables (not seen yet, we had no account) |
+| Finance | Billing, invoicing, collections, payables (from frontend code only, we had no account) |
 
 Sources: `[PERM]` for the first three, `[MENU]` for Finance. Details are in [02-roles.md](02-roles.md).
 
@@ -28,9 +28,10 @@ Sources: `[PERM]` for the first three, `[MENU]` for Finance. Details are in [02-
 - [ ] [02-roles.md](02-roles.md): who can do what, side by side
 - [ ] Role guides, step by step: [Cx](roles/cx.md), [Fleet](roles/fleet.md), [Operations](roles/operations.md)
 - [ ] Modules, one at a time: [Booking](04-modules/01-booking.md), [Shipping](04-modules/02-shipping.md), [Pickup](04-modules/03-pickup.md), [Receiving](04-modules/04-receiving.md), [Transfer](04-modules/05-transfer.md), [Delivery](04-modules/06-delivery.md), [Visibility](04-modules/07-visibility.md)
+- [ ] Supporting modules: [Data Management](04-modules/08-data-management.md), [Finance, money in](04-modules/09-finance-money-in.md), [Finance, money out](04-modules/10-finance-money-out.md), [Dashboards and Reports](04-modules/11-dashboards-reports.md), [Admin and Settings](04-modules/12-admin-settings.md)
 - [ ] [99-questions.md](99-questions.md): what we still need to ask
 
-Planned for later phases, not written yet: the remaining modules (Data Management, Finance, Dashboards, Admin), data model, architecture, a "find a feature" index, and the mobile map.
+Planned for later phases, not written yet: data model, architecture, a "find a feature" index, and the mobile map.
 
 ## How to read the sources
 

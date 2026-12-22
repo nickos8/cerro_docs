@@ -103,6 +103,8 @@ In the Billing Engine, charges are added and submitted. Where the HWB goes next 
 - **Above 0:** Invoicing, to be put on an SOA.
 - **0 or empty:** Collection, for payment.
 
+The full finance steps are in [Finance, money coming in](04-modules/09-finance-money-in.md).
+
 ## Shortcuts and undo
 
 - **Spot shipment:** skips the booking calendar, for walk-in or urgent cargo. `[TUTORIAL: Spot Shipment]` The spot shipment we looked at still had the pickup and warehouse statuses in its timeline. `[SCREEN: Track and Trace]` Whether staff do those steps or Cerro fills them in is a **GUESS (Q9)**.

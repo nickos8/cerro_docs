@@ -75,7 +75,7 @@ None of these roles has Finance or Inter-origin Transfer. Opening the Inter-orig
 
 - Custodian and Supervisor are equal in Cerro, although the names suggest a supervisor should have more. **GUESS (Q5)**: we don't know if this is intended.
 - The Shipping page has no "create shipment" permission in the lists we saw. Access to the page may be enough. **GUESS (Q7)**
-- `l2` and `l3` in the role names look like levels. **GUESS (Q6)**
+- `l2` and `l3` in the role names match the role levels 1 to 3 in Cerro. `[CODE: index-B93nE_1W.js]` What each level may do is a **GUESS (Q6)**.
 
 ## Roles we have not seen
 
