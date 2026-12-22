@@ -1,0 +1,70 @@
+# 99. Questions for my senior
+
+Most important first. Each GUESS in these docs points to a number here.
+
+## Main flow
+
+**Q1. Which action sets each status?**
+Our guess is the "Status after" column in [03-main-flow.md](03-main-flow.md#status-changes). The names are confirmed, but these triggers are not: Initiated, For pickup first and second attempt, Accepted by courier, Failed, Ready for shipment, CTL created, In-Transit, Delivery attempt.
+Also: the sample data in the code has a status "ctl updated", but the screens show "CTL In-Progress". Are they the same?
+
+**Q2. When does billing start?**
+Can an HWB be billed as soon as it is created, or only after delivery?
+
+**Q3. How do a booking, a transaction (TN) and an HWB relate?**
+Our guess: one booking has many TNs, one per destination, and each TN gets one HWB.
+
+**Q4. What happens after a failed delivery, and is "Received at Destination" always required?**
+The finished shipment we looked at did not appear to have that status.
+Our guess: it goes back into a new delivery list. How many attempts are allowed, and when is cargo returned to the shipper?
+
+## Roles
+
+**Q5. Should Custodian and Supervisor have the same role?**
+Both are `operations_l2_supervisor` with the same 76 permissions, so a Custodian can cancel waybills and approve delivery dates.
+
+**Q6. What does each role do in real life?**
+- What do `l2` and `l3` mean in the role names?
+- Cx can open the Failed Pickup Updates page by direct link, but it is not in the menu. Should Cx reschedule failed pickups?
+
+**Q7. What controls who can create a shipment?**
+We saw no "create shipment" permission. Is access to the Shipping page enough?
+
+**Q8. When does a target delivery date need approval?**
+The For Approval tab has a "Review Target Delivery Date" action. Does every change need approval? Can the person who asked for it approve it?
+
+**Q9. Which steps does a Spot shipment skip?**
+It skips the booking calendar, but a spot shipment's timeline still showed pickup and warehouse statuses. Does staff do those steps, or does Cerro fill them in?
+
+**Q10. How do the four payment terms change the process?**
+Prepaid, Collect, On Account Shipper, On Account Consignee. Do they affect billing, or does only the client's credit limit matter?
+
+**Q17. Should Cx be able to track shipments?**
+The Cx account cannot open Visibility or Track and Trace.
+
+**Q18. Can one HWB be split over several cargo transfers?**
+The screens show "Remaining Qty" and "Out Qty", which suggests yes.
+
+## Access I need
+
+**Q11.** Can I get read access to the frontend and backend repositories?
+
+**Q12.** Can I get dummy accounts for Finance, Admin and Driver?
+
+**Q13.** Is the data on `proto.cerrov5.wyred.tech` test data? May I create one shipment labelled `TEST` and follow it to delivery? That would answer most of Q1.
+
+## Possible issues to report
+
+Found while reading. None has been tested.
+
+**Q14. Can the login redirect send users to another website?**
+For a signed-in user, the home page follows a full web address given in `?redirect=`. We saw no list of allowed sites in that code. `[CODE: index-DsG6Y6mb.js]`
+
+**Q15. Is the theme preview script meant to be on this site?**
+The page loads `live-preview.min.js` from `tweakcn.com`, an outside site, with no integrity check. `[SCREEN: Login, page source]`
+
+**Q19. Why are some uploaded documents missing?**
+Some client and shipment attachments returned "404 not found" when their pages opened. `[SCREEN: Client details, Track and Trace]`
+
+**Q16. Typos on screen**
+"House Waybil List" `[SCREEN: Shipping]`, "CONSGINEE" `[SCREEN: Cargo Delivery List]` and "Doccumentation & Administrative Charges" `[CODE: index-Di_jnMEb.js]`.
