@@ -31,10 +31,9 @@ Sources: `[PERM]` for the first three, `[MENU]` for Finance. Details are in [02-
 - [ ] Supporting modules: [Data Management](04-modules/08-data-management.md), [Finance, money in](04-modules/09-finance-money-in.md), [Finance, money out](04-modules/10-finance-money-out.md), [Dashboards and Reports](04-modules/11-dashboards-reports.md), [Admin and Settings](04-modules/12-admin-settings.md)
 - [ ] [05-data-model.md](05-data-model.md): the main records and how they connect
 - [ ] [06-architecture.md](06-architecture.md): how Cerro is built
+- [ ] [07-mobile-map.md](07-mobile-map.md): how the planned mobile app matches the web app
 - [ ] [08-find-a-feature.md](08-find-a-feature.md): look up any page or its code
 - [ ] [99-questions.md](99-questions.md): what we still need to ask
-
-Planned for the last phase, not written yet: `07-mobile-map.md`, the mobile map.
 
 ## How to read the sources
 
@@ -48,6 +47,7 @@ Every claim has a source tag.
 | `[MENU]` | Menu and page list in the main frontend file, `index-DsG6Y6mb.js` |
 | `[CODE: file.js]` | Read in that built frontend file |
 | `[API]` | Field names or headers in API responses to our dummy account. We never recorded the values |
+| `[DESIGN: name]` | Screen in the Cerro Mobile prototype. It shows a plan, not a working app |
 | `[GENERAL]` | Common logistics or software meaning, not something Cerro states |
 | **GUESS (Q1)** | Not confirmed. The number points to a question in [99-questions.md](99-questions.md) |
 

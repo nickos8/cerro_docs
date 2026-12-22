@@ -81,6 +81,23 @@ Is `booking_meta` really one row per destination, and can one row have more than
 **Q36. What is the backend stack?**
 It looks like Laravel with Sanctum. Which version, which main packages, and how is the frontend source organised?
 
+## Mobile app
+
+**Q37. Does the server support the offline design?**
+Can it accept updates made earlier while offline, keep their original time, and refuse a second update for the same TN?
+
+**Q38. What proof does a stop need, and which reasons are allowed?**
+Is a photo required? Is a signature required for a failed stop? The web app has a long list of failure reasons, but the mobile design has only 4.
+
+**Q39. Should a driver be able to sign out with unsent updates?**
+The design warns that they will be lost. Would blocking sign-out until they are sent be safer?
+
+**Q40. How do roles work on mobile?**
+Does Cx use the app? When Ops updates a driver's stop, is it logged under the Ops user, or "on behalf of" the driver?
+
+**Q41. What will the mobile app be built with, and which API will it use?**
+Is it the same API as the web app? How will it log in, since the web app uses browser cookies? The design notes mention an existing driver app: does it stay, and can I see it?
+
 ## Access I need
 
 **Q11.** Can I get read access to the frontend and backend repositories?
